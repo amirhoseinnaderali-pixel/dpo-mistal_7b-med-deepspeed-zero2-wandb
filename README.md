@@ -8,7 +8,7 @@ Aligning 7B-scale language models with DPO typically requires substantial GPU me
 
 - **Base Model:** Mistral-7B
 - **Alignment Method:** Direct Preference Optimization (DPO) via `trl`
-- **Parameter Efficiency:** LoRA / QLoRA (`peft` + `bitsandbyte`)
+- **Parameter Efficiency:** LoRA / QLoRA (`peft` + `bitsandbytes`)
 - **Distributed Backend:** DeepSpeed ZeRO Stage 2 (`accelerate` + `deepspeed`) on `2× NVIDIA T4` GPUs
 - **Observability & Evaluation:** Full training/validation metric extraction and visualization via Weights & Biases (`wandb`, `matplotlib`, `seaborn`)
 
