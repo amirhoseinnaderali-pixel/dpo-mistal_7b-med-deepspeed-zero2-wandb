@@ -2,6 +2,8 @@
 
 Direct Preference Optimization (DPO) fine-tuning pipeline for **Mistral-7B** on medical preference data, optimized for dual-GPU (`2× T4`) environments using **DeepSpeed ZeRO-2**, **PEFT/LoRA**, **TRL**, and **Weights & Biases (W&B)** experiment tracking.
 
+This project studies preference training on medical text. Training metrics alone cannot establish clinical accuracy.
+
 ## Overview
 
 Aligning 7B-scale language models with DPO typically requires substantial GPU memory because both the policy and reference models must be evaluated during optimization. This repository demonstrates a memory-efficient distributed training setup using:
